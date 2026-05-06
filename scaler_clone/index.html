@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scaler Clone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <div class="logo">Scaler</div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#">Programs</a></li>
+                    <li><a href="#">Courses</a></li>
+                    <li><a href="#">Resources</a></li>
+                    <li><a href="#">For Business</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="#" class="nav-link">Login</a>
+                <button class="btn btn-primary apply-now-btn">Apply Now</button>
+            </div>
+            <button class="hamburger-menu" aria-label="Toggle navigation">
+                &#9776;
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <span class="badge">Learn from Industry Experts</span>
+                    <h1>Transform Your Career with <span class="highlight">Scaler</span></h1>
+                    <p class="subtext">Master in-demand tech skills with comprehensive curriculum and mentorship from top industry professionals.</p>
+                    <div class="hero-actions">
+                        <button class="btn btn-primary">Explore Programs</button>
+                        <button class="btn btn-secondary">Talk to an Advisor</button>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <svg class="hero-illustration" viewBox="0 0 600 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Learning illustration">
+                        <defs>
+                            <linearGradient id="heroBg" x1="0" y1="0" x2="1" y2="1">
+                                <stop offset="0%" stop-color="#1f1d80"/>
+                                <stop offset="100%" stop-color="#4f46e5"/>
+                            </linearGradient>
+                            <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+                                <stop offset="0%" stop-color="#ffffff"/>
+                                <stop offset="100%" stop-color="#f1f5ff"/>
+                            </linearGradient>
+                        </defs>
+                        <rect x="0" y="0" width="600" height="420" rx="24" fill="url(#heroBg)"/>
+                        <circle cx="510" cy="80" r="70" fill="#ffffff" opacity="0.08"/>
+                        <circle cx="80" cy="340" r="100" fill="#ffffff" opacity="0.08"/>
+                        <circle cx="540" cy="350" r="40" fill="#ffffff" opacity="0.06"/>
+
+                        <g transform="translate(70,90)">
+                            <rect width="340" height="220" rx="16" fill="url(#cardGrad)" stroke="#e5e7eb"/>
+                            <rect x="20" y="22" width="140" height="12" rx="6" fill="#1f1d80"/>
+                            <rect x="20" y="46" width="240" height="8" rx="4" fill="#cbd5e1"/>
+                            <rect x="20" y="62" width="200" height="8" rx="4" fill="#cbd5e1"/>
+                            <rect x="20" y="96" width="90" height="32" rx="8" fill="#1f1d80"/>
+                            <text x="65" y="117" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" font-weight="600" fill="#ffffff">Enroll</text>
+                            <rect x="120" y="96" width="90" height="32" rx="8" fill="#e0e7ff"/>
+                            <text x="165" y="117" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" font-weight="600" fill="#1f1d80">Demo</text>
+                            <circle cx="40" cy="170" r="16" fill="#4f46e5"/>
+                            <rect x="66" y="162" width="100" height="7" rx="3" fill="#475569"/>
+                            <rect x="66" y="176" width="140" height="7" rx="3" fill="#94a3b8"/>
+                        </g>
+
+                        <g transform="translate(380,220)">
+                            <rect width="190" height="130" rx="14" fill="#ffffff" stroke="#e5e7eb"/>
+                            <circle cx="32" cy="32" r="14" fill="#22c55e"/>
+                            <circle cx="32" cy="32" r="6" fill="#ffffff"/>
+                            <text x="56" y="37" font-family="Inter,sans-serif" font-size="14" font-weight="600" fill="#0f172a">Live Class</text>
+                            <rect x="16" y="62" width="158" height="8" rx="4" fill="#e2e8f0"/>
+                            <rect x="16" y="78" width="110" height="8" rx="4" fill="#e2e8f0"/>
+                            <rect x="16" y="100" width="70" height="18" rx="6" fill="#1f1d80"/>
+                            <text x="51" y="113" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" font-weight="600" fill="#ffffff">Join</text>
+                        </g>
+
+                        <g transform="translate(420,40)">
+                            <rect width="150" height="56" rx="12" fill="#ffffff"/>
+                            <circle cx="28" cy="28" r="14" fill="#4f46e5"/>
+                            <text x="28" y="33" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" font-weight="700" fill="#ffffff">PS</text>
+                            <rect x="50" y="18" width="84" height="6" rx="3" fill="#475569"/>
+                            <rect x="50" y="30" width="64" height="6" rx="3" fill="#94a3b8"/>
+                            <rect x="50" y="42" width="40" height="6" rx="3" fill="#22c55e"/>
+                        </g>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <section class="trusted-by-section">
+            <div class="container">
+                <p class="trusted-by-text">Trusted by leading companies:</p>
+                <div class="company-logos">
+                    <span>Google</span>
+                    <span>Microsoft</span>
+                    <span>Amazon</span>
+                    <span>Meta</span>
+                    <span>Netflix</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="features-section">
+            <div class="container">
+                <h2>Why Choose Scaler?</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <h3>Expert Mentorship</h3>
+                        <p>Learn from industry leaders and scale your career with personalized guidance.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>Comprehensive Curriculum</h3>
+                        <p>Master the latest technologies and concepts with a structured, in-depth syllabus.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>Career Services</h3>
+                        <p>Get dedicated support for resume building, interview preparation, and job placement.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>Community & Networking</h3>
+                        <p>Connect with a vibrant community of peers and alumni for continuous learning.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="programs-section section-alternate-bg">
+            <div class="container">
+                <h2>Our Programs</h2>
+                <div class="programs-grid">
+                    <div class="program-card">
+                        <div class="program-icon">💻</div>
+                        <h3>Software Engineering</h3>
+                        <p>Become a top-tier software engineer with advanced concepts and practical skills.</p>
+                        <a href="#" class="btn btn-secondary">Learn More</a>
+                    </div>
+                    <div class="program-card">
+                        <div class="program-icon">📈</div>
+                        <h3>Data Science & Analytics</h3>
+                        <p>Unlock the power of data with cutting-edge tools and techniques.</p>
+                        <a href="#" class="btn btn-secondary">Learn More</a>
+                    </div>
+                    <div class="program-card">
+                        <div class="program-icon">🚀</div>
+                        <h3>Product Management</h3>
+                        <p>Lead and innovate in the tech space with strategic product management skills.</p>
+                        <a href="#" class="btn btn-secondary">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonials-section">
+            <div class="container">
+                <h2>Hear from our students</h2>
+                <div class="testimonials-carousel">
+                    <div class="testimonial-card">
+                        <p class="quote">"Scaler completely changed my career trajectory. The mentorship and curriculum were invaluable."
+                        </p>
+                        <div class="author">
+                            <p><strong>Priya Sharma</strong></p>
+                            <p>Software Engineer at Google</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="quote">"The practical projects and expert guidance helped me land my dream job."
+                        </p>
+                        <div class="author">
+                            <p><strong>Rahul Verma</strong></p>
+                            <p>Data Scientist at Microsoft</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="quote">"An incredible learning experience. Scaler equipped me with the skills needed for the top tech roles."
+                        </p>
+                        <div class="author">
+                            <p><strong>Anjali Singh</strong></p>
+                            <p>Product Manager at Amazon</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section section-alternate-bg">
+            <div class="container">
+                <h2>Ready to accelerate your career?</h2>
+                <p>Join thousands of developers who have transformed their careers with Scaler.</p>
+                <button class="btn btn-primary">Apply Now</button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-columns">
+                <div class="footer-col">
+                    <h3>Programs</h3>
+                    <ul>
+                        <li><a href="#">Software Engineering</a></li>
+                        <li><a href="#">Product Management</a></li>
+                        <li><a href="#">Data Science</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Company</h3>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="#">Free Courses</a></li>
+                        <li><a href="#">Webinars</a></li>
+                        <li><a href="#">Community</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Legal</h3>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-brand">
+                <div class="logo">Scaler</div>
+                <p>Empowering tech professionals for the future.</p>
+            </div>
+            <div class="footer-social">
+                <a href="#">X</a>
+                <a href="#">LinkedIn</a>
+                <a href="#">Facebook</a>
+            </div>
+            <div class="footer-copyright">
+                © 2024 Scaler. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
